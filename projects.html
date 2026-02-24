@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects & Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="profile-container projects-container">
+        <div class="calculator-section">
+            <h2>Days Lived Calculator</h2>
+            <p>Enter your date of birth:</p>
+            <input type="date" id="dob-input">
+            <button onclick="calculateDays()">Calculate</button>
+            <div id="result" class="result-text"></div>
+        </div>
+
+        <div class="links">
+            <a href="index.html">Back to Home</a>
+        </div>
+    </div>
+
+    <script>
+        function calculateDays() {
+            const dobInput = document.getElementById('dob-input').value;
+            if (!dobInput) {
+                document.getElementById('result').innerText = "Please select a date.";
+                return;
+            }
+
+            const dob = new Date(dobInput);
+            const today = new Date();
+            
+            // Calculate difference in milliseconds
+            const diffTime = Math.abs(today - dob);
+            
+            // Convert to days
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            
+            document.getElementById('result').innerText = `You have lived for approximately ${diffDays.toLocaleString()} days!`;
+        }
+    </script>
+</body>
+</html>

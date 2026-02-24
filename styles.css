@@ -1,0 +1,126 @@
+/* Basic styling for the entire page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    /* Light grey background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* Full screen height */
+    margin: 0;
+}
+
+/* Styling the profile card */
+.profile-container {
+    background-color: rgba(255, 255, 255, 0.03);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+}
+
+/* Styling the profile image */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* Makes image circular */
+    object-fit: cover;
+    border: 5px solid #6366f1;
+}
+
+/* Adding space around text */
+.intro {
+    margin: 20px 0;
+}
+
+h1 {
+    color: #ffffff;
+}
+
+h3 {
+    color: #a5a6d1;
+    font-weight: normal;
+}
+
+p {
+    color: #a5a6d1;
+}
+
+/* Simple link styling */
+.links a {
+    text-decoration: none;
+    color: white;
+    background-color: #6366f1;
+    padding: 10px 15px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.links a:hover {
+    background-color: #4f46e5;
+}
+
+/* New styles for projects page */
+.projects-container {
+    max-width: 500px;
+}
+
+.projects-list {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.project-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 20px 0;
+}
+
+.calculator-section {
+    margin-bottom: 20px;
+}
+
+.calculator-section h2 {
+    color: white;
+}
+
+input[type="date"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #6366f1;
+    background: #1e293b;
+    color: white;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+button {
+    background-color: #6366f1;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #4f46e5;
+}
+
+.result-text {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #6366f1;
+}
